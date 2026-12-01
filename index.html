@@ -3,14 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  </title>Chelsi Rianti Putri Motulo - Profil Pribadi</title>
-  <!-- Tailwind CSS -->
+  <title>Chelsi Rianti Putri Motulo — Ruang Pribadi</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <!-- Font Awesome untuk Ikon -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
   <script>
@@ -18,326 +15,386 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           },
           colors: {
-            royal: {
-              50: '#faf5ff',
-              100: '#f3e8ff',
-              200: '#e9d5ff',
-              500: '#c084fc',
-              600: '#a855f7',
-              700: '#9333ea',
-              800: '#7e22ce',
-              900: '#581c87',
-            }
+            lilacbg: '#f5effc',
+            lilaccard: '#fbf8ff',
+            lilacborder: '#decbf7',
+            lilacdeep: '#6838a5',
+            lilacdark: '#4d2580',
+            lilacmuted: '#755e94',
+            lilacsoft: '#eadcfa',
+            lilacaccent: '#9b6ad6',
           }
         }
       }
     }
   </script>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-royal-600 selection:text-white">
-<divclass=foto-chelsi-jpg.jpg<div></div>
-  <!-- Notifikasi Toast (Pengganti alert) -->
-  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 border border-slate-700">
-    <i class="fa-solid fa-circle-check text-blue-400 text-lg"></i>
-    <span id="toast-message" class="text-sm font-medium">Perubahan berhasil disimpan!</span>
-  </div>
+<body class="bg-lilacbg text-lilacdeep antialiased selection:bg-lilacdeep selection:text-lilaccard">
 
-  <!-- Navigasi Atas (Navbar) -->
-  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80 transition-all">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-16 sm:h-20">
-        <!-- Logo / Nama Singkat -->
-        <a href="#profil" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-royal-600 to-royal-800 text-white flex items-center justify-center font-display font-bold text-lg shadow-sm group-hover:scale-105 transition-transform">
-            C
-          </div>
-          <span class="font-display font-bold text-lg sm:text-xl text-slate-900 tracking-tight">
-            Chelsi<span class="text-royal-600">.</span>
-          </span>
-        </a>
+  <!-- Navbar Atas -->
+  <header class="sticky top-0 z-40 bg-lilacbg/90 backdrop-blur-md border-b border-lilacborder">
+    <div class="max-w-xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <span class="w-8 h-8 rounded-full border border-lilacaccent bg-lilacsoft flex items-center justify-center font-serif text-base font-bold text-lilacdeep">
+          C
+        </span>
+        <span class="font-serif text-2xl font-bold tracking-tight text-lilacdeep">
+          Chelsi.
+        </span>
+      </a>
 
-        <!-- Menu Desktop -->
-        <nav class="hidden md:flex items-center gap-8">
-          <a href="#profil" class="text-sm font-medium text-slate-600 hover:text-royal-600 transition-colors">Profil</a>
-          <a href="#biodata" class="text-sm font-medium text-slate-600 hover:text-royal-600 transition-colors">Biodata</a>
-          <a href="#tentang" class="text-sm font-medium text-slate-600 hover:text-royal-600 transition-colors">Tentang Saya</a>
-          <a href="#kontak" class="px-5 py-2.5 rounded-full bg-royal-600 hover:bg-royal-700 text-white text-sm font-medium shadow-sm shadow-royal-600/20 transition-all hover:-translate-y-0.5">
-            Hubungi Saya
-          </a>
-        </nav>
-
-        <!-- Tombol Menu Mobile -->
-        <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 transition-colors">
-          <i class="fa-solid fa-bars text-xl"></i>
-        </button>
-      </div>
+      <button id="menu-btn" aria-label="Menu" class="p-2 text-lilacdeep hover:opacity-75 transition-opacity">
+        <i class="fa-solid fa-bars text-lg"></i>
+      </button>
     </div>
 
-    <!-- Dropdown Menu Mobile -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
-      <a href="#profil" class="block px-4 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-royal-50 hover:text-royal-600 transition-colors">Profil</a>
-      <a href="#biodata" class="block px-4 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-royal-50 hover:text-royal-600 transition-colors">Biodata</a>
-      <a href="#tentang" class="block px-4 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-royal-50 hover:text-royal-600 transition-colors">Tentang Saya</a>
-      <a href="#kontak" class="block px-4 py-2.5 rounded-xl text-base font-medium text-royal-600 bg-royal-50 font-semibold">Hubungi Saya</a>
+    <!-- Menu Dropdown -->
+    <div id="mobile-menu" class="hidden bg-lilaccard border-b border-lilacborder px-5 py-4 space-y-2.5 text-sm font-medium">
+      <a href="#profil-utama" class="block py-1.5 text-lilacdeep hover:underline">Profil Utama</a>
+      <a href="#mengenal-lebih-dekat" class="block py-1.5 text-lilacdeep hover:underline">Mengenal Lebih Dekat</a>
+      <a href="#garis-waktu" class="block py-1.5 text-lilacdeep hover:underline">Garis Waktu Kehidupan</a>
+      <a href="#minat-hobi" class="block py-1.5 text-lilacdeep hover:underline">Minat & Hobi</a>
+      <a href="#pesan-singkat" class="block py-1.5 text-lilacdeep hover:underline">Kirim Pesan Singkat</a>
     </div>
   </header>
 
-  <main>
-    <!-- Bagian Utama (Hero Section) -->
-    <section id="profil" class="relative overflow-hidden pt-10 pb-20 sm:pt-16 sm:pb-28 bg-gradient-to-b from-royal-50/70 via-white to-slate-50">
-      <!-- Dekorasi Latar Belakang -->
-      <div class="absolute top-0 right-0 -translate-y-1/3 translate-x-1/4 w-96 h-96 bg-royal-200/40 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-80 h-80 bg-blue-100/60 rounded-full blur-3xl pointer-events-none"></div>
+  <main id="top" class="max-w-xl mx-auto px-5 pt-8 pb-16 space-y-14">
 
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 gap-y-12 lg:items-center">
-
-          <!-- Kolom Foto Profil (Menonjol di Halaman Depan) -->
-          <div class="lg:col-span-5 flex justify-center order-1 lg:order-2">
-            <div class="relative group">
-              <!-- Aksen Bingkai Belakang -->
-              <div class="absolute -inset-3 bg-gradient-to-tr from-royal-700 via-royal-500 to-blue-300 rounded-[2rem] blur-sm opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
-              <div class="absolute -inset-1.5 bg-gradient-to-tr from-royal-600 to-blue-400 rounded-[1.85rem] opacity-80"></div>
-
-              <!-- Bingkai Foto Utama -->
-              <div class="relative bg-white p-2.5 rounded-[1.75rem] shadow-xl border border-blue-100">
-                <div class="w-64 h-80 sm:w-72 sm:h-96 rounded-2xl overflow-hidden bg-royal-600 relative">
-                  <img
-                    src="foto-chelsi.jpg.jpg"
-                    alt="Foto Profil Chelsi Rianti Putri Motulo"
-                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                    onerror="this.onerror=null; this.src='https://placehold.co/400x500/1d4ed8/ffffff?text=Chelsi';"
-                  />
-                </div>
-
-                <!-- Badge Lokasi Mengambang -->
-                <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-max bg-white px-4 py-2 rounded-full shadow-md border border-slate-100 flex items-center gap-2">
-                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <span class="text-xs font-semibold text-slate-700">Tomohon, Sulawesi Utara</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Kolom Sapaan & Perkenalan -->
-          <div class="lg:col-span-7 text-center lg:text-left order-2 lg:order-1 space-y-6">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-100/80 text-royal-800 text-xs sm:text-sm font-semibold tracking-wide">
-              <i class="fa-solid fa-sparkles text-royal-600"></i>
-              <span>Selamat Datang di Halaman Profil Saya</span>
-            </div>
-
-            <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-slate-900 leading-[1.15] tracking-tight">
-              Halo, Saya <br class="hidden sm:block">
-              <span class="text-transparent bg-clip-text bg-gradient-to-r from-royal-700 to-royal-500">
-                Chelsi Rianti Putri Motulo
-              </span>
-            </h1>
-
-            <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Senang berkenalan dengan Anda! Saya adalah pribadi yang antusias dalam belajar hal-hal baru, berkembang secara konsisten, dan menghargai proses serta kerja sama yang baik.
-            </p>
-
-            <!-- Tombol Aksi Cepat -->
-            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <a href="#biodata" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-semibold text-sm sm:text-base shadow-md shadow-royal-600/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
-                <span>Lihat Biodata Lengkap</span>
-                <i class="fa-solid fa-arrow-down text-xs"></i>
-              </a>
-              <a href="#tentang" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold text-sm sm:text-base transition-all flex items-center justify-center gap-2">
-                <span>Tentang & Minat Saya</span>
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Bagian Biodata / Informasi Pribadi -->
-    <section id="biodata" class="py-16 sm:py-24 bg-white border-y border-slate-200/70">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <span class="text-royal-600 font-semibold text-xs sm:text-sm uppercase tracking-wider">Informasi Pribadi</span>
-          <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Biodata Singkat</h2>
-          <p class="text-slate-500 mt-3 text-sm sm:text-base">Data diri utama untuk mengenal saya lebih dekat secara formal maupun personal.</p>
+    <!-- Kartu Foto Utama & Sapaan -->
+    <section id="profil-utama" class="space-y-7 text-center">
+      <!-- Bingkai Kartu Foto -->
+      <div class="bg-lilaccard rounded-[1.75rem] p-3.5 border border-lilacborder shadow-[0_10px_30px_rgb(104,56,165,0.10)]">
+        <div class="relative rounded-[1.25rem] overflow-hidden aspect-[4/5] bg-lilacsoft border border-lilacborder/70">
+          <img
+            id="foto-profil-img"
+            src="foto-chelsi.jpg.jpg"
+            alt="Chelsi Rianti Putri Motulo"
+            class="w-full h-full object-cover object-top"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x750/eadcfa/6838a5?text=Chelsi+Motulo';"
+          />
         </div>
 
-        <!-- Kartu Biodata Rapi -->
-        <div class="bg-gradient-to-br from-slate-50 to-royal-50/40 rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-
-            <!-- Item 1: Nama Lengkap -->
-            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4 hover:border-royal-200 transition-colors">
-              <div class="w-12 h-12 rounded-xl bg-royal-50 text-royal-600 flex items-center justify-center shrink-0 text-lg">
-                <i class="fa-solid fa-user"></i>
-              </div>
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Nama Lengkap</p>
-                <p class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">Chelsi Rianti Putri Motulo</p>
-              </div>
-            </div>
-
-            <!-- Item 2: Tempat, Tanggal Lahir -->
-            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4 hover:border-royal-200 transition-colors">
-              <div class="w-12 h-12 rounded-xl bg-royal-50 text-royal-600 flex items-center justify-center shrink-0 text-lg">
-                <i class="fa-solid fa-cake-candles"></i>
-              </div>
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Tempat, Tanggal Lahir</p>
-                <p class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">Tomohon, 14 Agustus 2007</p>
-              </div>
-            </div>
-
-            <!-- Item 3: Usia -->
-            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4 hover:border-royal-200 transition-colors">
-              <div class="w-12 h-12 rounded-xl bg-royal-50 text-royal-600 flex items-center justify-center shrink-0 text-lg">
-                <i class="fa-solid fa-hourglass-half"></i>
-              </div>
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Usia Saat Ini</p>
-                <p class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">
-                  <span id="umur-otomatis">19</span> Tahun
-                </p>
-              </div>
-            </div>
-
-            <!-- Item 4: Domisili / Asal -->
-            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4 hover:border-royal-200 transition-colors">
-              <div class="w-12 h-12 rounded-xl bg-royal-50 text-royal-600 flex items-center justify-center shrink-0 text-lg">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Asal / Domisili</p>
-                <p class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">Kali Selatan, Kecamatan Pineleng, Kabupaten Minahasa, Sulawesi Utara</p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bagian Tentang Saya & Minat (Dengan Fitur Mode Edit Sederhana) -->
-    <section id="tentang" class="py-16 sm:py-24 bg-slate-50">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <!-- Header Bagian & Tombol Mode Edit -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+        <div class="pt-4 pb-2 px-2 flex items-center justify-between text-left">
           <div>
-            <span class="text-royal-600 font-semibold text-xs sm:text-sm uppercase tracking-wider">Mengenal Lebih Jauh</span>
-            <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Tentang Saya & Minat</h2>
+            <p class="font-serif text-xl font-bold text-lilacdeep leading-snug">
+              Chelsi Rianti Putri Motulo
+            </p>
+            <p class="text-xs text-lilacmuted mt-0.5">
+              Tomohon, 14 Agustus 2007
+            </p>
           </div>
-
-          <button id="toggle-edit-btn" onclick="toggleEditMode()" class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-white hover:bg-royal-50 text-royal-700 border border-royal-200 text-xs sm:text-sm font-semibold shadow-sm transition-all flex items-center gap-2">
-            <i id="edit-icon" class="fa-solid fa-pen-to-square"></i>
-            <span id="edit-btn-text">Sesuaikan Teks Profil</span>
+          <button
+            id="like-btn"
+            type="button"
+            aria-label="Sukai profil"
+            class="w-9 h-9 rounded-full border border-lilacborder bg-lilacsoft/70 flex items-center justify-center text-lilacdeep hover:bg-lilacsoft transition-colors"
+          >
+            <i id="like-icon" class="fa-regular fa-heart text-sm"></i>
           </button>
         </div>
+      </div>
 
-        <!-- Panduan Singkat Saat Mode Edit Aktif -->
-        <div id="edit-guide" class="hidden mb-8 p-4 rounded-2xl bg-royal-900 text-white flex items-start sm:items-center gap-3 shadow-md">
-          <i class="fa-solid fa-circle-info text-blue-300 text-lg mt-0.5 sm:mt-0"></i>
-          <p class="text-xs sm:text-sm leading-relaxed">
-            <strong class="font-semibold">Mode Edit Aktif:</strong> Klik langsung pada teks di dalam kartu di bawah ini untuk mengubah riwayat atau minat Anda. Klik tombol <strong>"Simpan Perubahan"</strong> di atas jika sudah selesai.
+      <!-- Label Tempat & Tanggal Lahir -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lilaccard border border-lilacborder text-xs text-lilacmuted">
+        <i class="fa-solid fa-location-dot text-[11px] text-lilacaccent"></i>
+        <span>Lahir di Tomohon</span>
+        <span>•</span>
+        <span>14 Agustus 2007</span>
+      </div>
+
+      <!-- Judul Hero -->
+      <div class="space-y-4">
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold leading-[1.12] text-lilacdeep">
+          Halo, Saya <span class="italic font-semibold text-lilacaccent">Chelsi Rianti</span><br />
+          Putri Motulo
+        </h1>
+        <p class="text-sm sm:text-[15px] leading-relaxed text-lilacmuted max-w-md mx-auto">
+          Selamat datang di ruang digital pribadi saya. Tempat di mana saya berbagi cerita, langkah perjalanan hidup, hobi, serta hal-hal sederhana yang membawa kehangatan setiap harinya.
+        </p>
+      </div>
+
+      <!-- Pill Informasi Singkat -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 text-xs text-lilacdeep font-medium">
+        <span class="px-3.5 py-2 rounded-full bg-lilaccard border border-lilacborder inline-flex items-center gap-1.5">
+          <i class="fa-regular fa-calendar text-lilacaccent"></i>
+          <span id="usia-pill">19 Tahun</span>
+        </span>
+        <span class="px-3.5 py-2 rounded-full bg-lilaccard border border-lilacborder inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-sparkles text-lilacaccent"></i>
+          <span>Leo</span>
+        </span>
+        <span class="px-3.5 py-2 rounded-full bg-lilaccard border border-lilacborder inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-map-pin text-lilacaccent"></i>
+          <span>Sulawesi Utara</span>
+        </span>
+      </div>
+
+      <!-- Tombol Aksi Utama -->
+      <div class="space-y-3 pt-1 max-w-sm mx-auto">
+        <a
+          href="#mengenal-lebih-dekat"
+          class="w-full py-3.5 px-6 rounded-full bg-lilacdeep hover:bg-lilacdark text-lilaccard text-sm font-medium transition-colors flex items-center justify-center gap-2 shadow-sm shadow-lilacdeep/25"
+        >
+          <span>Kenali Lebih Dekat</span>
+          <span class="text-xs">↘</span>
+        </a>
+
+        <label
+          for="upload-foto-lokal"
+          class="w-full py-3.5 px-6 rounded-full bg-lilaccard hover:bg-lilacsoft text-lilacdeep border border-lilacborder text-sm font-medium transition-colors flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <i class="fa-regular fa-image text-lilacaccent"></i>
+          <span>Pilih / Ganti Foto Profil</span>
+        </label>
+        <input id="upload-foto-lokal" type="file" accept="image/*" class="hidden" />
+      </div>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="mengenal-lebih-dekat" class="space-y-6 pt-2">
+      <div class="text-center space-y-2">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-lilacaccent">
+          TENTANG SAYA
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-lilacdeep leading-tight">
+          Mengenal Chelsi<br />Lebih Dekat
+        </h2>
+        <p class="text-xs sm:text-sm text-lilacmuted max-w-md mx-auto leading-relaxed">
+          Setiap orang memiliki cerita uniknya masing-masing. Berikut adalah sekilas informasi pribadi dan nilai-nilai yang saya pegang.
+        </p>
+      </div>
+
+      <!-- Kartu Informasi Pribadi -->
+      <div class="bg-lilaccard rounded-3xl p-6 border border-lilacborder space-y-5 shadow-[0_6px_24px_rgb(104,56,165,0.06)]">
+        <div class="flex items-center gap-3 pb-3 border-b border-lilacborder">
+          <span class="w-8 h-8 rounded-full bg-lilacdeep text-lilaccard flex items-center justify-center text-xs">
+            <i class="fa-solid fa-user"></i>
+          </span>
+          <h3 class="font-serif text-2xl font-bold text-lilacdeep">Informasi Pribadi</h3>
+        </div>
+
+        <div class="space-y-4 text-sm">
+          <div class="pb-3 border-b border-lilacborder/70">
+            <p class="text-[11px] uppercase tracking-wider text-lilacmuted font-medium">NAMA LENGKAP</p>
+            <p class="font-semibold text-lilacdeep mt-1">Chelsi Rianti Putri Motulo</p>
+          </div>
+
+          <div class="pb-3 border-b border-lilacborder/70">
+            <p class="text-[11px] uppercase tracking-wider text-lilacmuted font-medium">TEMPAT LAHIR</p>
+            <p class="font-semibold text-lilacdeep mt-1">Tomohon, Sulawesi Utara</p>
+          </div>
+
+          <div class="pb-3 border-b border-lilacborder/70">
+            <p class="text-[11px] uppercase tracking-wider text-lilacmuted font-medium">TANGGAL LAHIR</p>
+            <p class="font-semibold text-lilacdeep mt-1">14 Agustus 2007</p>
+          </div>
+
+          <div class="pb-3 border-b border-lilacborder/70">
+            <p class="text-[11px] uppercase tracking-wider text-lilacmuted font-medium">ZODIAK</p>
+            <p class="font-semibold text-lilacdeep mt-1">Leo ♌</p>
+          </div>
+
+          <div>
+            <p class="text-[11px] uppercase tracking-wider text-lilacmuted font-medium">DOMISILI</p>
+            <p class="font-semibold text-lilacdeep mt-1">Kali Selatan, Kec. Pineleng, Kab. Minahasa, Sulawesi Utara</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu Narasi Perkenalan -->
+      <div class="bg-lilaccard rounded-3xl p-6 border border-lilacborder space-y-4 shadow-[0_6px_24px_rgb(104,56,165,0.06)]">
+        <h3 class="font-serif text-2xl font-bold text-lilacdeep">Halo, Senang Bertemu Denganmu!</h3>
+        <div class="space-y-3.5 text-sm text-lilacmuted leading-relaxed">
+          <p>
+            Saya <strong class="text-lilacdeep font-semibold">Chelsi Rianti Putri Motulo</strong>, lahir di <strong class="text-lilacdeep font-semibold">Tomohon</strong> pada tanggal <strong class="text-lilacdeep font-semibold">14 Agustus 2007</strong>. Tumbuh di lingkungan yang membuat saya sangat menghargai kebersamaan, ketenangan, dan proses bertumbuh secara perlahan namun pasti.
+          </p>
+          <p>
+            Menempuh pendidikan dari SD GMIM 2 Kali, SMP Kristen Kali, SMA Negeri 7 Manado, hingga kini berkuliah di <strong class="text-lilacdeep font-semibold">Universitas Sam Ratulangi Manado (Angkatan 2025)</strong> menjadi perjalanan yang membentuk rasa ingin tahu dan semangat belajar saya. Bagi saya, setiap hari adalah kesempatan baru untuk berkembang menjadi versi diri yang lebih baik.
+          </p>
+        </div>
+      </div>
+
+      <!-- Kartu Nilai Diri -->
+      <div class="space-y-3.5">
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-regular fa-sun"></i>
+          </div>
+          <h4 class="font-serif text-xl font-bold text-lilacdeep">Hangat & Ramah</h4>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Menghargai setiap pertemuan, komunikasi yang baik, dan menjalin pertemanan yang tulus.
           </p>
         </div>
 
-        <!-- Grid Kartu Tentang Saya -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-          <!-- Kartu 1: Pendidikan -->
-          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-royal-100 text-royal-700 flex items-center justify-center text-xl mb-5">
-                <i class="fa-solid fa-graduation-cap"></i>
-              </div>
-              <h3 class="font-display text-lg font-bold text-slate-900 mb-3">Riwayat Pendidikan</h3>
-              <div id="editable-pendidikan" class="editable-field text-sm text-slate-600 space-y-2.5 leading-relaxed rounded-xl p-1 -m-1">
-                <p class="font-semibold text-slate-800">• SD/SMP/SMA</p>
-                <p class="text-slate-500">• SD GMIM 2 KALI/SMP KRISTEN KALI/SMA Negeri 7 Manado/Sekarang Berkuliah di Universitas Sam Ratulangi Manado, Angkatan 2025</p>
-              </div>
-            </div>
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-solid fa-mountain-sun"></i>
           </div>
+          <h4 class="font-serif text-xl font-bold text-lilacdeep">Disiplin & Adaptif</h4>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Berusaha menjaga manajemen waktu, tanggung jawab, dan cepat menyesuaikan diri di lingkungan baru.
+          </p>
+        </div>
 
-          <!-- Kartu 2: Hobi & Minat -->
-          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-blue-50 text-royal-600 flex items-center justify-center text-xl mb-5">
-                <i class="fa-solid fa-heart"></i>
-              </div>
-              <h3 class="font-display text-lg font-bold text-slate-900 mb-3">Hobi & Ketertarikan</h3>
-              <div id="editable-hobi" class="editable-field text-sm text-slate-600 space-y-2.5 leading-relaxed rounded-xl p-1 -m-1">
-                <p>• Membaca</p>
-                <p>• Menonton</p>
-                <p>• Mendengarkan Musik</p>
-              </div>
-            </div>
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-solid fa-book-open"></i>
           </div>
-
-          <!-- Kartu 3: Keahlian & Pencapaian -->
-          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-            <div>
-              <div class="w-12 h-12 rounded-2xl bg-royal-100 text-royal-700 flex items-center justify-center text-xl mb-5">
-                <i class="fa-solid fa-award"></i>
-              </div>
-              <h3 class="font-display text-lg font-bold text-slate-900 mb-3">Keahlian & Pencapaian</h3>
-              <div id="editable-keahlian" class="editable-field text-sm text-slate-600 space-y-2.5 leading-relaxed rounded-xl p-1 -m-1">
-                <p>• Komunikasi yang baik & kerja sama tim</p>
-                <p>• Manajemen waktu dan kedisiplinan</p>
-                <p>• Cepat beradaptasi dengan lingkungan baru</p>
-              </div>
-            </div>
-          </div>
-
+          <h4 class="font-serif text-xl font-bold text-lilacdeep">Terus Belajar</h4>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Selalu antusias mengasah wawasan, pengalaman baru, dan potensi diri setiap hari.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Bagian Kontak / Terhubung -->
-    <section id="kontak" class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <span class="text-royal-600 font-semibold text-xs sm:text-sm uppercase tracking-wider">Mari Terhubung</span>
-        <h2 class="font-display text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Hubungi Saya</h2>
-        <p class="text-slate-500 mt-3 text-sm sm:text-base max-w-xl mx-auto">
-          Silakan terhubung melalui kanal di bawah ini untuk sapaan, kolaborasi, atau keperluan lainnya.
+    <!-- Garis Waktu Kehidupan -->
+    <section id="garis-waktu" class="space-y-6 pt-2">
+      <div class="text-center space-y-1.5">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-lilacaccent">
+          JEJAK CERITA
         </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-lilacdeep">
+          Garis Waktu Kehidupan
+        </h2>
+      </div>
 
-        <!-- Tombol Media Sosial / Kontak (Bisa diganti link aslinya) -->
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-          <a href="mailto:chelsimotulo062@gmail.com" onclick="showToast('Membuka aplikasi email...')" class="px-5 py-3 rounded-2xl bg-slate-50 hover:bg-royal-600 text-slate-700 hover:text-white border border-slate-200 hover:border-royal-600 transition-all flex items-center gap-2.5 text-sm font-medium shadow-sm">
-            <i class="fa-solid fa-envelope text-base"></i>
-            <span>Email</span>
-          </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-2xl bg-slate-50 hover:bg-royal-600 text-slate-700 hover:text-white border border-slate-200 hover:border-royal-600 transition-all flex items-center gap-2.5 text-sm font-medium shadow-sm">
-            <i class="fa-brands fa-instagram text-base"></i>
-            <span>Instagram</span>
-          </a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-2xl bg-slate-50 hover:bg-royal-600 text-slate-700 hover:text-white border border-slate-200 hover:border-royal-600 transition-all flex items-center gap-2.5 text-sm font-medium shadow-sm">
-            <i class="fa-brands fa-linkedin text-base"></i>
-            <span>LinkedIn</span>
-          </a>
+      <div class="relative pl-6 border-l border-lilacaccent/50 space-y-6 ml-2">
+        <div class="relative">
+          <span class="w-3 h-3 rounded-full bg-lilacdeep absolute -left-[30px] top-6 ring-4 ring-lilacbg"></span>
+          <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-lilacsoft border border-lilacborder text-[11px] text-lilacdeep font-medium">
+              14 Agustus 2007
+            </span>
+            <h3 class="font-serif text-xl font-bold text-lilacdeep">Awal Perjalanan di Tomohon</h3>
+            <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+              Lahir di Tomohon dengan nama Chelsi Rianti Putri Motulo. Awal dari perjalanan penuh kasih sayang dan dukungan keluarga.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative">
+          <span class="w-3 h-3 rounded-full bg-lilacdeep absolute -left-[30px] top-6 ring-4 ring-lilacbg"></span>
+          <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-lilacsoft border border-lilacborder text-[11px] text-lilacdeep font-medium">
+              Masa Sekolah
+            </span>
+            <h3 class="font-serif text-xl font-bold text-lilacdeep">Tumbuh & Belajar Bersama</h3>
+            <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+              Menjalani masa pendidikan dari SD GMIM 2 Kali, SMP Kristen Kali, hingga SMA Negeri 7 Manado dengan banyak pelajaran dan pertemanan berkesan.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative">
+          <span class="w-3 h-3 rounded-full bg-lilacdeep absolute -left-[30px] top-6 ring-4 ring-lilacbg"></span>
+          <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-lilacsoft border border-lilacborder text-[11px] text-lilacdeep font-medium">
+              Angkatan 2025 & Masa Depan
+            </span>
+            <h3 class="font-serif text-xl font-bold text-lilacdeep">Melangkah di Dunia Perkuliahan</h3>
+            <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+              Melanjutkan pendidikan tinggi di Universitas Sam Ratulangi Manado sambil terus mengembangkan diri dan menyiapkan masa depan.
+            </p>
+          </div>
         </div>
       </div>
     </section>
-  </main>
 
-  <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-xs sm:text-sm">
-    <div class="max-w-6xl mx-auto px-4">
-      <p>&copy; <span id="tahun-sekarang">2026</span> <span class="text-white font-medium">Chelsi Rianti Putri Motulo</span>. Seluruh hak cipta dilindungi.</p>
-    </div>
-  </footer>
+    <!-- Minat & Hobi -->
+    <section id="minat-hobi" class="space-y-6 pt-2">
+      <div class="text-center space-y-2">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-lilacaccent">
+          HAL YANG SAYA SUKAI
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-lilacdeep">
+          Minat & Hobi
+        </h2>
+        <p class="text-xs sm:text-sm text-lilacmuted max-w-md mx-auto">
+          Beberapa aktivitas favorit yang selalu menemani waktu luang dan menyegarkan pikiran.
+        </p>
+      </div>
 
-  <!-- JavaScript Interaktif -->
-  <script>
-    // 1. Toggle Menu Mobile
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
+      <div class="space-y-3.5">
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-solid fa-book"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-lilacdeep">Membaca</h3>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Menambah wawasan, sudut pandang baru, dan cerita menarik di waktu luang.
+          </p>
+        </div>
 
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-solid fa-film"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-lilacdeep">Menonton</h3>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Menikmati tontonan seru dan inspiratif sebagai cara bersantai melepas penat. Saya juga suka membaca cerita-cerita novel ataupun AU (Alternative Universe).
+          </p>
+        </div>
+
+        <div class="bg-lilaccard rounded-2xl p-5 border border-lilacborder space-y-2">
+          <div class="w-9 h-9 rounded-xl bg-lilacsoft border border-lilacborder flex items-center justify-center text-lilacdeep text-sm">
+            <i class="fa-solid fa-music"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-lilacdeep">Mendengarkan Musik</h3>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Menikmati alunan musik yang menenangkan saat belajar, beristirahat, atau bepergian.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kirim Pesan Singkat -->
+    <section id="pesan-singkat" class="pt-2">
+      <div class="bg-lilaccard rounded-3xl p-6 sm:p-7 border border-lilacborder space-y-6 shadow-[0_6px_24px_rgb(104,56,165,0.06)]">
+        <div class="space-y-2">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-lilacaccent">
+            TETAP TERHUBUNG
+          </p>
+          <h2 class="font-serif text-3xl font-bold text-lilacdeep">
+            Kirim Pesan Singkat
+          </h2>
+          <p class="text-xs sm:text-sm text-lilacmuted leading-relaxed">
+            Ingin menyapa atau berteman? Jangan ragu untuk meninggalkan pesan singkat di bawah ini.
+          </p>
+
+          <div class="pt-2 space-y-2 text-xs text-lilacmuted">
+            <p class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-lilacaccent w-4"></i>
+              <span>Kali Selatan, Pineleng, Sulawesi Utara</span>
+            </p>
+            <p class="flex items-center gap-2">
+              <i class="fa-regular fa-calendar text-lilacaccent w-4"></i>
+              <span>14 Agustus 2007</span>
+            </p>
+          </div>
+        </div>
+
+        <form id="pesan-form" class="space-y-4">
+          <div>
+            <label for="nama-pengirim" class="block text-[11px] font-semibold uppercase tracking-wider text-lilacmuted mb-1.5">
+              Chelsi Rianti Putri Motulo 
+            </label>
+            <input
+              id="nama-pengirim"
+              type="text"
+              required
+              placeholder="Masukkan nama Anda..."
+              class="w-full px-4 py-3 rounded-xl bg-lilacbg border border-lilacborder text-sm text-lilacdeep placeholder:text-lilacmuted/70 focus:outline-none focus:border-lilacdeep"
+            />
+          </div>
+
+          <div>
+            <label for="isi-pesan" class="block text-[11px] font-semibold uppercase tracking-wider text-lilacmuted mb-1.5">
+              
+"Perbaiki diri, perbaiki ibadah, Pelan-pelan Tuhan pasti memudahkan segala urusanmu."
+            </label>
+            <
